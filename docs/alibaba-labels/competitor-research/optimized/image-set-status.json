@@ -3491,6 +3491,141 @@
           "alibaba_published": false
         }
       }
+    },
+    "ALI-TZ-001220": {
+      "sku": "ALI-TZ-001220",
+      "generated": true,
+      "updated_at": "2026-12-11T17:07:48.8422268+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254,
+      "image_sets": {
+        "ali-product-image-set-gold-detail": {
+          "generated": true,
+          "template_id": "ali-product-image-set-gold-detail",
+          "template_version": 1,
+          "image_count": 16,
+          "main_count": 6,
+          "detail_count": 10,
+          "width": 1254,
+          "height": 1254,
+          "technical_pass": true,
+          "visual_pass": true,
+          "user_accepted": false,
+          "alibaba_published": false
+        }
+      }
+    },
+    "ALI-TZ-001221": {
+      "sku": "ALI-TZ-001221",
+      "generated": true,
+      "updated_at": "2026-12-11T17:07:48.8422268+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254,
+      "image_sets": {
+        "ali-product-image-set-gold-detail": {
+          "generated": true,
+          "template_id": "ali-product-image-set-gold-detail",
+          "template_version": 1,
+          "image_count": 16,
+          "main_count": 6,
+          "detail_count": 10,
+          "width": 1254,
+          "height": 1254,
+          "technical_pass": true,
+          "visual_pass": true,
+          "user_accepted": false,
+          "alibaba_published": false
+        }
+      }
+    },
+    "ALI-TZ-001222": {
+      "sku": "ALI-TZ-001222",
+      "generated": true,
+      "updated_at": "2026-12-11T17:07:48.8422268+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254,
+      "image_sets": {
+        "ali-product-image-set-gold-detail": {
+          "generated": true,
+          "template_id": "ali-product-image-set-gold-detail",
+          "template_version": 1,
+          "image_count": 16,
+          "main_count": 6,
+          "detail_count": 10,
+          "width": 1254,
+          "height": 1254,
+          "technical_pass": true,
+          "visual_pass": true,
+          "user_accepted": false,
+          "alibaba_published": false
+        }
+      }
+    },
+    "ALI-TZ-001223": {
+      "sku": "ALI-TZ-001223",
+      "generated": true,
+      "updated_at": "2026-12-11T17:07:48.8422268+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254,
+      "image_sets": {
+        "ali-product-image-set-gold-detail": {
+          "generated": true,
+          "template_id": "ali-product-image-set-gold-detail",
+          "template_version": 1,
+          "image_count": 16,
+          "main_count": 6,
+          "detail_count": 10,
+          "width": 1254,
+          "height": 1254,
+          "technical_pass": true,
+          "visual_pass": true,
+          "user_accepted": false,
+          "alibaba_published": false
+        }
+      }
+    },
+    "ALI-TZ-001224": {
+      "sku": "ALI-TZ-001224",
+      "generated": true,
+      "updated_at": "2026-12-11T17:07:48.8422268+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254,
+      "image_sets": {
+        "ali-product-image-set-gold-detail": {
+          "generated": true,
+          "template_id": "ali-product-image-set-gold-detail",
+          "template_version": 1,
+          "image_count": 16,
+          "main_count": 6,
+          "detail_count": 10,
+          "width": 1254,
+          "height": 1254,
+          "technical_pass": true,
+          "visual_pass": true,
+          "user_accepted": false,
+          "alibaba_published": false
+        }
+      }
     }
   }
 }
