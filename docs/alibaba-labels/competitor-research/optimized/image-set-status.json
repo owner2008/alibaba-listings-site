@@ -3681,6 +3681,17 @@
       "description_count": 10,
       "width": 1254,
       "height": 1254
+    },
+    "ALI-TZ-001230": {
+      "sku": "ALI-TZ-001230",
+      "generated": true,
+      "updated_at": "2026-12-12T08:03:04.233Z",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
     }
   }
 }
