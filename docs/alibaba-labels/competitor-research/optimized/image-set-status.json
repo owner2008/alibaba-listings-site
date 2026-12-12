@@ -3626,6 +3626,61 @@
           "alibaba_published": false
         }
       }
+    },
+    "ALI-TZ-001225": {
+      "sku": "ALI-TZ-001225",
+      "generated": true,
+      "updated_at": "2026-12-12T11:16:09+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
+    },
+    "ALI-TZ-001226": {
+      "sku": "ALI-TZ-001226",
+      "generated": true,
+      "updated_at": "2026-12-12T11:16:09+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
+    },
+    "ALI-TZ-001227": {
+      "sku": "ALI-TZ-001227",
+      "generated": true,
+      "updated_at": "2026-12-12T11:16:09+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
+    },
+    "ALI-TZ-001228": {
+      "sku": "ALI-TZ-001228",
+      "generated": true,
+      "updated_at": "2026-12-12T11:16:09+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
+    },
+    "ALI-TZ-001229": {
+      "sku": "ALI-TZ-001229",
+      "generated": true,
+      "updated_at": "2026-12-12T11:16:09+08:00",
+      "source": "file_verified",
+      "image_count": 16,
+      "main_count": 6,
+      "description_count": 10,
+      "width": 1254,
+      "height": 1254
     }
   }
 }
