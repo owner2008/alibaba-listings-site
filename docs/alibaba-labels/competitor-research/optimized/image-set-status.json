@@ -3692,6 +3692,76 @@
       "description_count": 10,
       "width": 1254,
       "height": 1254
+    },
+    "ALI-TZ-001231": {
+      "sku": "ALI-TZ-001231",
+      "generated": true,
+      "updated_at": "2026-12-16T09:02:02.266535+00:00",
+      "source": "file_verified",
+      "image_count": 24,
+      "main_count": 6,
+      "description_count": 18,
+      "width": 1254,
+      "height": 1254,
+      "template_id": "ali-product-image-set-gold-detail",
+      "template_version": 2,
+      "profile": "professional"
+    },
+    "ALI-TZ-001232": {
+      "sku": "ALI-TZ-001232",
+      "generated": true,
+      "updated_at": "2026-12-16T09:02:05.268650+00:00",
+      "source": "file_verified",
+      "image_count": 24,
+      "main_count": 6,
+      "description_count": 18,
+      "width": 1254,
+      "height": 1254,
+      "template_id": "ali-product-image-set-gold-detail",
+      "template_version": 2,
+      "profile": "professional"
+    },
+    "ALI-TZ-001233": {
+      "sku": "ALI-TZ-001233",
+      "generated": true,
+      "updated_at": "2026-12-16T09:02:08.043488+00:00",
+      "source": "file_verified",
+      "image_count": 24,
+      "main_count": 6,
+      "description_count": 18,
+      "width": 1254,
+      "height": 1254,
+      "template_id": "ali-product-image-set-gold-detail",
+      "template_version": 2,
+      "profile": "professional"
+    },
+    "ALI-TZ-001234": {
+      "sku": "ALI-TZ-001234",
+      "generated": true,
+      "updated_at": "2026-12-16T09:02:10.752465+00:00",
+      "source": "file_verified",
+      "image_count": 24,
+      "main_count": 6,
+      "description_count": 18,
+      "width": 1254,
+      "height": 1254,
+      "template_id": "ali-product-image-set-gold-detail",
+      "template_version": 2,
+      "profile": "professional"
+    },
+    "ALI-TZ-001235": {
+      "sku": "ALI-TZ-001235",
+      "generated": true,
+      "updated_at": "2026-12-16T09:02:13.586225+00:00",
+      "source": "file_verified",
+      "image_count": 24,
+      "main_count": 6,
+      "description_count": 18,
+      "width": 1254,
+      "height": 1254,
+      "template_id": "ali-product-image-set-gold-detail",
+      "template_version": 2,
+      "profile": "professional"
     }
   }
 }
